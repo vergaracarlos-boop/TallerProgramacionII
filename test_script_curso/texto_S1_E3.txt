@@ -1,4 +1,0 @@
-id_sensor	posicion_m	deformacion_mm
-S-01	10.0	0.040
-   
-S-02	20.0	0.080
