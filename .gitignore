@@ -1,5 +1,6 @@
-# Carpeta para producción de capsulas y documentos.
+# Carpeta que no deben sincronizarse.
 fito9017-produccion/
+test_script_curso/
 
 # Archivos temporales
 *~
